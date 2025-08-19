@@ -1,0 +1,11 @@
+ul{
+    display: flex;
+    background-color: rgb(255, 232, 28);
+    list-style: none;
+    justify-content: space-around;
+    padding: 10px;
+    color: rgb(13, 13, 13);
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    }
